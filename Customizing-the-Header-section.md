@@ -31,3 +31,18 @@ Currently, the logo **GBASTOS** is a text element that can be updated at `header
 ```
 
 You can also replace the _text element_ with an image tag `<img>`.
+
+## Customizing the NAV-BAR
+
+The nav-container is correlated to each `section` that composes the resume template, look the snippet below:
+
+```html
+<ul>
+    <li><a (click)="resetMenu()" href="#about" i18n="nav@@aboutMe" itemprop="url"><span itemprop="name">About me</span></a></li>
+    <li><a (click)="resetMenu()" href="#experience" i18n="nav@@experiences" itemprop="url"><span itemprop="name">Experiences</span></a></li>
+    <li><a (click)="resetMenu()" href="#posts" i18n="nav@@posts" itemprop="url"><span itemprop="name">Posts</span></a></li>
+    <li><a (click)="resetMenu()" href="#contact" i18n="nav@@contact" itemprop="url"><span itemprop="name">Contact</span></a></li>
+</ul>
+```
+
+Notice that each `<li>` contains an anchor tag `<a>` that points to the `ID` property of each section of the template _(e.g: #about_). The main [router file](https://github.com/guilhermeborgesbastos/live-resume/blob/master/src/app/app-routing.module.ts) knows how to handle each _path_. Basically, the `fragment routing` is being used, to relate the anchor `<a href="#about">` with an `<section id="about">` inner the [About component template](https://github.com/guilhermeborgesbastos/live-resume/tree/master/src/app/about).
