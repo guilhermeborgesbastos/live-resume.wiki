@@ -54,9 +54,13 @@ In order to add a new element to the navigation, you just need to append inner t
 Let's suppose you want to add a new item called **Projects**, see code below:
 
 ```html
+<ul>
+...
 <li><a (click)="resetMenu()" href="#projects" i18n="nav@@projects" itemprop="url"><span itemprop="name">Projects</span></a></li>
+...
+</ul>
 ```
 
 Where we have:
-* `href="#projects"` - The `href` attribute that matches with the `id` attribute of the `<section id="projects">` inner the new component that should be also created. This will bind the click of the `Projects` in the nav with its respective component.
+* `href="#projects"` - The `href` attribute that matches with the `id` attribute of the `<section id="projects">` into the new component. This will bind the click of the `Projects` in the nav with its respective component.
 
