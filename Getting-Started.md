@@ -1,27 +1,41 @@
-# LiveResume
+## Prerequisite
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 9.0.3.
+1. It is required to have Node.js with version _12.18.0_ or higher. To see what version of Node.js is installed on your machine type the following command in the terminal:
+```
+node -v
+```
 
-## Development server
+2. If you haven't installed Node.js in your machine then go to [this link](https://nodejs.org/en/download/) in order to install node.
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
+3. It is required to have NPM with version _6.14.0_ or higher. To see what version of NPM is installed on your machine type the following command in the terminal:
+```
+npm -v
+```
 
-## Code scaffolding
+4. If you haven't installed NPM in your machine then go to [this link](https://www.npmjs.com/get-npm) in order to install NPM.
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+## How to install and Execute locally
 
-## Build
+1. Fork this repository, by clicking the `Fork` button at the top-right on this page.
+[![Learn how to fork GitHub projects](/markdown/fork.png)](https://guides.github.com/activities/forking/)
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory. Use the `--prod` flag for a production build.
+2. Clone the forked repository from your GitHub account.
+```
+https://github.com/[replace-with-your-github-username]/live-resume.git
+```
 
-## Running unit tests
+3. Go to the cloned directory (e.g. `cd live-resume`).
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+4. Run `npm install`.
 
-## Running end-to-end tests
+5. Inner the folder of the cloned project, start the application:
+```
+ng serve --host 0.0.0.0 --configuration=en
+```
+**Note:** the optional parameters:
+* ` --host 0.0.0.0` useful if you want to see how your application runs on a mobile or from some other laptop/computer/network. 
+* ` --configuration=en` in this example the application will be displayed in **en-US**, by replacing the `en`with `pt` => `--configuration=pt`, the application language would be **pt-BR**. 
 
-Run `ng e2e` to execute the end-to-end tests via [Protractor](http://www.protractortest.org/).
+6. After that, the command will start a server instance and listen on port `4200`. Open (http://localhost:4200/) in your browser. The **Live Resume** will be displayed.
 
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI README](https://github.com/angular/angular-cli/blob/master/README.md).
+> Please, feel free to make improvements, or any sort of changes and send it back via **pull request**. Your contribution is always welcome!
