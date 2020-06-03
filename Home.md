@@ -39,5 +39,5 @@ You as a **Web Developer** should say no for the conventional ~~text curriculum~
 * Source code verified by static code analyzers (safe and ready for production);
 * Ready for CND usage.
 
-### Next step
+#### Next step
 [Getting started page](https://github.com/guilhermeborgesbastos/live-resume/wiki/getting-started)
