@@ -1,4 +1,4 @@
-[< Wiki Home page](https://github.com/guilhermeborgesbastos/live-resume/wiki/home)
+[< Wiki Home page](home)
 
 This Wiki page will lead you through the installation until the project execution. In case of issues, feel free to enter in our community on [![Gitter](https://badges.gitter.im/live-resume/community.svg)](https://gitter.im/live-resume/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge).
 
@@ -44,4 +44,4 @@ ng serve --host 0.0.0.0 --configuration=en
 
 > Please, feel free to make improvements, or any sort of changes and send it back via **pull request**. Your contribution is always welcome!
 
-[Adobe XD Template >](https://github.com/guilhermeborgesbastos/live-resume/wiki/Adobe-XD-Template)
+[Applying Customizations >](applying-customizations)
