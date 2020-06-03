@@ -13,6 +13,9 @@ This Wiki page will lead you through the customization of the sections of the 'L
 ## Internationalization topics
 * [Including a new language]();
 
+## Schema.org topics
+* [Updating structured data]();
+
 ## Firebase topics
 * [Updating the Firebase account]();
 
