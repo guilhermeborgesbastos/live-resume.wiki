@@ -29,3 +29,5 @@ Currently, the logo **GBASTOS** is a text element that can be updated at `header
     <a (click)="resetMenu()" href="#" class="logo" itemprop="name" itemprop="logo">gbastos</a>
 </div>
 ```
+
+You can also replace the _text element_ with an image tag `<img>`.
