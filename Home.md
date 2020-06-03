@@ -18,11 +18,11 @@
 <div align="center">
 <br>
 
-[![Watch the video](/markdown/LiveResumePreview.gif)](https://guilhermeborgesbastos.com/?source=github)
+[![Watch the video](https://github.com/guilhermeborgesbastos/live-resume/raw/master/markdown/LiveResumePreview.gif)](https://guilhermeborgesbastos.com/?source=github)
 
 </div>
 
-You as a **Web Developer** should say no for the conventional ~~text curriculum~~! **Why not make your own 'Live Resume' instead of an ordinary CV?!** All the code is fully available on this respository.
+You as a **Web Developer** should say no for the conventional ~~text curriculum~~! **Why not make your own 'Live Resume' instead of an ordinary CV?!** All the code is fully available on this repository.
 
 ## What's included?
 
