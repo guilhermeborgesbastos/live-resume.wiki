@@ -1,1 +1,1 @@
-2020 © Copyright  **Guilherme Borges Bastos**
+[LinkedIn](https://www.linkedin.com/in/guilhermeborgesbastos/) [GitHub](https://github.com/guilhermeborgesbastos) [Facebook](https://www.facebook.com/guilherme.borgesbastos)  **Live Resume Community Support** [![Gitter](https://badges.gitter.im/live-resume/community.svg)](https://gitter.im/live-resume/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
