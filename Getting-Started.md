@@ -17,7 +17,7 @@ npm -v
 ## How to install and Execute locally
 
 1. Fork this repository, by clicking the `Fork` button at the top-right on this page.
-[![Learn how to fork GitHub projects](/markdown/fork.png)](https://guides.github.com/activities/forking/)
+[![Learn how to fork GitHub projects](https://github.com/guilhermeborgesbastos/live-resume/raw/master/markdown/fork.png)](https://guides.github.com/activities/forking/)
 
 2. Clone the forked repository from your GitHub account.
 ```
