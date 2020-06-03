@@ -34,9 +34,9 @@ You can also replace the _text element_ with an image tag `<img>`.
 
 ## Customizing the NAV-BAR
 
-### Add a new menu item
+### Adding a new menu item
 
-The nav-container is correlated to each `section` that composes the resume template, look the snippet below:
+The nav-container is correlated to each `section` that composes the resume template, look at the snippet below:
 
 ```html
 <ul>
@@ -63,4 +63,5 @@ Let's suppose you want to add a new item called **Projects**, see code below:
 
 Where we have:
 * `href="#projects"` - The `href` attribute that matches with the `id` attribute of the `<section id="projects">` into the new component. This will bind the click of the `Projects` in the nav with its respective component.
+* `i18n="nav@@projects"` - The `i18n` is an property used by the internationalization lib ([i18n](https://angular.io/guide/i18n)). This will be used to create the custom translations. Read more about internationalization [here](https://angular.io/guide/i18n).
 
