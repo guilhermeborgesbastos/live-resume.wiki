@@ -45,4 +45,4 @@ The nav-container is correlated to each `section` that composes the resume templ
 </ul>
 ```
 
-Notice that each `<li>` contains an anchor tag `<a>` that points to the `ID` property of each section of the template _(e.g: #about_). The main [router file](https://github.com/guilhermeborgesbastos/live-resume/blob/master/src/app/app-routing.module.ts) knows how to handle each _path_. Basically, the `fragment routing` is being used, to relate the anchor `<a href="#about">` with an `<section id="about">` inner the [About component template](https://github.com/guilhermeborgesbastos/live-resume/tree/master/src/app/about).
+Notice that each `<li>` contains an anchor tag `<a>` that points to the `ID` attribute of each section of the template _(e.g: #about_). The main [router file](https://github.com/guilhermeborgesbastos/live-resume/blob/master/src/app/app-routing.module.ts) knows how to handle each _path_. Basically, the `fragment routing` is being used, to relate the anchor `<a href="#about">` with an `<section id="about">` inner the [About component template](https://github.com/guilhermeborgesbastos/live-resume/tree/master/src/app/about).
