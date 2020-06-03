@@ -11,8 +11,8 @@
 </div>
 
 <h4 align="center">
-  :necktie: :briefcase: Build fast :rocket: and easy the best Personal Web Application resume!
-  <br>:anchor: Stand out of the crowd by showing a professional website/resume.
+  :anchor: Stand out of the crowd by showing a professional website/resume.
+  <br>:necktie: :briefcase: Build fast :rocket: and easy the best Personal Web Application resume!
 </h4>
 
 <div align="center">
