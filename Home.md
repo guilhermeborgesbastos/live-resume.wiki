@@ -37,6 +37,6 @@ You as a **Web Developer** should say no for the conventional ~~text curriculum~
 * Composed of 5 custom sections ([Welcome](https://guilhermeborgesbastos.com/), [About Me](https://guilhermeborgesbastos.com/about), [Experiences](https://guilhermeborgesbastos.com/experience), [Posts](https://guilhermeborgesbastos.com/posts), and [Contact](https://guilhermeborgesbastos.com/contact));
 * Router fragment friendly (e.g: https://guilhermeborgesbastos.com/posts );
 * Source code verified by static code analyzers (safe and ready for production);
-* Ready for CND usage.
+* Ready for CDN usage.
 
 [Getting started page >](https://github.com/guilhermeborgesbastos/live-resume/wiki/getting-started)
