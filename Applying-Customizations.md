@@ -2,7 +2,7 @@
 
 This Wiki page will lead you through the customization of the sections of the 'Live Resume' template. In case of issues, feel free to enter in our community on [![Gitter](https://badges.gitter.im/live-resume/community.svg)](https://gitter.im/live-resume/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge).
 
-## Downloading Abode XD template:
+## Downloading Adobe XD template:
 
 The Adobe XD template file can be downloaded [here](https://drive.google.com/file/d/1zNLb6hENYFOkfpRuSU-SyOZo5z-2-5WP/view?usp=sharing). With it, you can have full access to the layout resources, doing any desired changes prior to actually start to apply the customization on the code. This can be useful in order to avoid re-working.
 
