@@ -34,6 +34,8 @@ You can also replace the _text element_ with an image tag `<img>`.
 
 ## Customizing the NAV-BAR
 
+### Add a new menu item
+
 The nav-container is correlated to each `section` that composes the resume template, look the snippet below:
 
 ```html
@@ -45,4 +47,16 @@ The nav-container is correlated to each `section` that composes the resume templ
 </ul>
 ```
 
-Notice that each `<li>` contains an anchor tag `<a>` that points to the `ID` attribute of each section of the template _(e.g: #about_). The main [router file](https://github.com/guilhermeborgesbastos/live-resume/blob/master/src/app/app-routing.module.ts) knows how to handle each _path_. Basically, the `fragment routing` is being used, to relate the anchor `<a href="#about">` with an `<section id="about">` inner the [About component template](https://github.com/guilhermeborgesbastos/live-resume/tree/master/src/app/about).
+Notice that each `<li>` contains an anchor tag `<a>` that points to the `ID` attribute of each section of the template _(e.g: #about_). The main [router file](https://github.com/guilhermeborgesbastos/live-resume/blob/master/src/app/app-routing.module.ts) knows how to handle each _path_. Basically, the `fragment routing` is being used, to relate the anchor `<a href="#about">` with an `<section id="about">` inner the [About component template](https://github.com/guilhermeborgesbastos/live-resume/blob/d09cba272d14489f1dd52249478c4d65b6e22c09/src/app/about/about.component.html#L1).
+
+In order to add a new element to the navigation, you just need to append inner the `<ul>` a new `<li>`.
+
+Let's suppose you want to add a new item called **Projects**, see code below:
+
+```html
+<li><a (click)="resetMenu()" href="#projects" i18n="nav@@projects" itemprop="url"><span itemprop="name">Projects</span></a></li>
+```
+
+Where we have:
+* `href="#projects"` - The `href` attribute that matches with the `id` attribute of the `<section id="projects">` inner the new component that should be also created. This will bind the click of the `Projects` in the nav with its respective component.
+
