@@ -29,9 +29,9 @@ In order to update the `About Me` profile picture, go to the [about.component.sc
 
 > P.S: use the `/src/assets`folder for placing your assets.
 
-## Updating 'About me' text contents
+## Updating _About me_ text contents
 
-All the text content is placed into a single JSON [file](https://github.com/guilhermeborgesbastos/live-resume/blob/master/src/assets/data/about.json), placed in the `src/assets/data/about.json`.
+All the text content is placed into a single JSON [file](https://github.com/guilhermeborgesbastos/live-resume/blob/master/src/assets/data/about.json), placed in the `src/assets/data/about.json`. By updating the JSON file, the _About me_ section will reflect those changes. In order to avoid issues, make sure to understand the JSON file data structure in the next topic.
 
 ### Understanding each interface
 
