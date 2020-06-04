@@ -1,6 +1,6 @@
 [< Getting Started page](getting-started)
 
-This Wiki page will lead you through the customization of the sections of the 'Live Resume' template. In case of issues, feel free to enter in our community on [![Gitter](https://badges.gitter.im/live-resume/community.svg)](https://gitter.im/live-resume/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge).
+This Wiki page will lead you through the customization of the sections of the 'Live Resume' template. In case of issues, feel free to enter in our community on [![Gitter](https://badges.gitter.im/live-resume/community.svg)](https://gitter.im/live-resume/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge) and post your questions.
 
 ## Downloading Adobe XD template:
 
