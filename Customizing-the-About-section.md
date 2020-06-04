@@ -137,19 +137,19 @@ In order to update the `About Me` profile picture, go to the [about.component.sc
 
 Access the [about.json:12](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/assets/data/about.json#L12) and update the JSON accordingly to your expectations:
 
-> In case of doubt, read about the [IAboutMedia interface properties](Customizing-the-About-section#iaboutmedia-interface-properties).
+> In case of doubt read about the [IAboutMedia interface properties](Customizing-the-About-section#iaboutmedia-interface-properties).
 
 ## Updating hobbies
 
 Access the [about.json:29](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/assets/data/about.json#L29) and update the JSON accordingly to your expectations:
 
-> In case of doubt, read about the [IAboutHobby interface properties](Customizing-the-About-section#iabouthobby-interface-properties).
+> In case of doubt read about the [IAboutHobby interface properties](Customizing-the-About-section#iabouthobby-interface-properties).
 
 ## Updating _About me_ text elements
 
 All the _About me_ text elements are placed into [about.json](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/assets/data/about.json#L2) file or in the [template file](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about.component.ts#L30). By updating those files, the _About me_ section will reflect the changes. See examples below:
 
-### Updating _name_ & years old
+### Updating _name_ & _years old_
 
 Access the [template file](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about.component.ts#L30) and update the value of the variables `name` and `yearsOld`:
 
@@ -161,3 +161,9 @@ ngOnInit(): void {
 }
 ...
 ```
+
+### Updating _profile text_ description(s)
+
+Access the [about.json](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/assets/data/about.json#L2) file and update the `description` text for each available language.
+
+> In case of doubt, read about the [IAboutInternationalization interface properties](Customizing-the-About-section#iaboutinternationalization-interface-properties).
