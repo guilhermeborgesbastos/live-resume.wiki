@@ -133,6 +133,19 @@ In order to update the `About Me` profile picture, go to the [about.component.sc
 
 > P.S: use the `/src/assets`folder for placing your assets.
 
-## Updating _About me_ text contents
+## Updating _About me_ text elements
 
-All the _About me_ text profile is placed into a single JSON file [about.json:1](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/assets/data/about.json#L2) at `src/assets/data/about.json`. By updating the JSON file, the _About me_ section will reflect those changes.
+All the _About me_ text elements are placed into [about.json](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/assets/data/about.json#L2) file or in the [template file](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about.component.ts#L30). By updating those files, the _About me_ section will reflect the changes. See examples below:
+
+### Updating _name_ & years old
+
+Access the [template file](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about.component.ts#L30) and update the value of the variables `name` and `yearsOld`:
+
+```javascript
+...
+ngOnInit(): void {
+    this.name = 'Guilherme Borges Bastos' // Sets here, your full name
+    this.yearsOld = this.calcAge("1993-06-29"); // Sets here, your date birthday [ format YYYY-MM-DD]
+}
+...
+```
