@@ -45,3 +45,18 @@ Several people asked me about the caricature service. I did my caricature on [Ca
 
 ## Customizing the background skill icons
 
+The entire code that belongs to the Welcome Background child component can be found [here](https://github.com/guilhermeborgesbastos/live-resume/tree/master/src/app/welcome/welcome-background):
+```
+/src/app/welcome/welcome-background
+```
+
+### Child Component schema
+
+The Welcome Background component files are based on the schema below:
+
+| File  |  Description |
+|---|---|
+| welcome-background.component.html | Contains the view template |
+| welcome-background.component.scss | Contains the styles |
+| welcome-background.component.responsivity.scss | Contains the responsive styles |
+| welcome-background.component.ts | Contains the component's logic |
