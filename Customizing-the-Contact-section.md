@@ -42,3 +42,11 @@ ngOnInit(): void {
 
 ### Preview
 
+![Contact Custom Preview Image](https://github.com/guilhermeborgesbastos/live-resume/blob/master/markdown/contact-custom-preview.png?raw=true&cache=off)
+
+## Updating contact photo
+
+In order to update the `Contact` profile picture, go to the [about.component.scss:129](https://github.com/guilhermeborgesbastos/live-resume/blob/1ac04ea0132eccfe864664194e7f0efd83592850/src/app/contact/contact.component.scss#L129) and update the `background-image: url(...)` with the URL of the desired profile image. 
+
+> P.S: use the `/src/assets` folder for placing your assets.
+
