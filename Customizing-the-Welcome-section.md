@@ -64,11 +64,11 @@ Several people asked me about the caricature service. I did my caricature on [Ca
 
 ## Customizing the background skill icons
 
-All the skill icons are basic `<img>` tags, in order to update them, it is just necessary to replace the `src` attribute with the path of the desired resource _(.svg, .png, etc...)_ and the `alt` attribute with its new value. The file target of the changes can be found [here](https://github.com/guilhermeborgesbastos/live-resume/blob/master/src/app/welcome/welcome-background/welcome-background.component.html).
+All the skill icons are basic `<img>` tags, in order to update them, it's just necessary to replace the `src` attribute with the path of the desired resource _(.svg, .png, etc...)_ and the `alt` attribute with its new value. The file target of the changes can be found [here](https://github.com/guilhermeborgesbastos/live-resume/blob/master/src/app/welcome/welcome-background/welcome-background.component.html).
 
 ## Customizing the dialog phrases
 
-The dialog component has a [directive](https://github.com/guilhermeborgesbastos/live-resume/tree/master/src/app/welcome/welcome-dialog/welcome-dialog-typing) that is in charge of displaying the phrases in the dialog frame. In order to update the phrases displayed in the dialog, its just necessary to update the `data` property in the [view file](https://github.com/guilhermeborgesbastos/live-resume/blob/d3dc0601ddf30170dce2265fa68564b244925702/src/app/welcome/welcome-dialog/welcome-dialog.component.html#L11).
+The dialog component has a [directive](https://github.com/guilhermeborgesbastos/live-resume/tree/master/src/app/welcome/welcome-dialog/welcome-dialog-typing) that is in charge of displaying the phrases in the dialog frame. In order to update the phrases displayed in the dialog, it's just necessary to update the `data` property in the [view file](https://github.com/guilhermeborgesbastos/live-resume/blob/d3dc0601ddf30170dce2265fa68564b244925702/src/app/welcome/welcome-dialog/welcome-dialog.component.html#L11).
 
 ```html
 <span
