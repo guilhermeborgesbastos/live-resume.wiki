@@ -28,3 +28,17 @@ The **About component** files are based on the schema below:
 In order to update the `About Me` profile picture, go to the [about.component.scss:96](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about.component.scss#L96) and update the `background-image: url(...)` with the URL of the desired profile image. 
 
 > P.S: use the `/src/assets`folder for placing your assets.
+
+## Updating 'About me' text contents
+
+All the text content is placed into a single JSON [file](https://github.com/guilhermeborgesbastos/live-resume/blob/master/src/assets/data/about.json), placed in the `src/assets/data/about.json`.
+
+### 
+
+The _About Me_ component used the [about-interfaces.ts]() in order to standardize the inputs coming from the `src/assets/data/about.json`. Below it's described the structure of each property in the `IAbout` [interface](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L1).
+
+| Property Name | Type Interface | Is Mandatory |
+|---|---|:---:|
+| [internationalization](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L7) | IAboutInternationalization | ✔️ |
+| [medias](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L12) | IAboutMedia | ❌ |
+| [hobbies](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L18) | IAboutHobby | ❌ |
