@@ -25,6 +25,28 @@ The **Posts component** files are based on the schema below:
 
 ***
 
+## Updating Firebase info
+
+The contact form used Firestore from `Firebase` to store the form submissions. Follow the next steps in order to set up your Firebase credentials:
+
+### Create/Use Firebase account
+
+On this [official link](https://firebase.google.com/docs/web/setup), do the steps 1 and 2 only, which explains the necessary steps for the creation of a Firebase account. As soon as you reach the point where Firebase provides the `firebaseConfig` information, copy this information:
+
+**firebaseConfig structure**
+
+```javascript
+var firebaseConfig = {
+  apiKey: "api-key",
+  authDomain: "project-id.firebaseapp.com",
+  databaseURL: "https://project-id.firebaseio.com",
+  projectId: "project-id",
+  storageBucket: "project-id.appspot.com",
+  messagingSenderId: "sender-id",
+  appID: "app-id",
+};
+```
+
 ## Updating contact info
 
 Access the [contact template file](https://github.com/guilhermeborgesbastos/live-resume/blob/1ac04ea0132eccfe864664194e7f0efd83592850/src/app/contact/contact.component.ts#L65) and update the value of the variables `name`, `email`, `phone` and `location`:
