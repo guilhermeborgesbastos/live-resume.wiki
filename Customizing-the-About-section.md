@@ -133,6 +133,18 @@ In order to update the `About Me` profile picture, go to the [about.component.sc
 
 > P.S: use the `/src/assets`folder for placing your assets.
 
+## Updating social media
+
+Access the [about.json:12](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/assets/data/about.json#L12) and update the JSON accordingly to your expectations:
+
+> In case of doubt, read about the [IAboutMedia interface properties](iaboutmedia-interface-properties).
+
+## Updating hobbies
+
+Access the [about.json:12](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/assets/data/about.json#L12) and update the JSON accordingly to your expectations:
+
+> In case of doubt, read about the [IAboutHobby interface properties](iabouthobby-interface-properties).
+
 ## Updating _About me_ text elements
 
 All the _About me_ text elements are placed into [about.json](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/assets/data/about.json#L2) file or in the [template file](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about.component.ts#L30). By updating those files, the _About me_ section will reflect the changes. See examples below:
