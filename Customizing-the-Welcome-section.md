@@ -108,3 +108,5 @@ Notice that the `data` property is an array of objects, with the following struc
 |---|---|
 | language | Must contain a valid [LOCALE_ID](https://angular.io/api/core/LOCALE_ID) value  |
 | phrases | An array of strings per language, containing the individual phases to be displayed |
+
+[< Applying Customizations page](applying-customizations)
