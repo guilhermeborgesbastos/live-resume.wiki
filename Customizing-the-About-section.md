@@ -43,7 +43,7 @@ The _About Me_ component used the [about-interfaces.ts]() in order to standardiz
 | medias | [IAboutMedia](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L12) | ❌ |
 | hobbies | [IAboutHobby](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L18) | ❌ |
 
-#### IAboutInternationalization interface properties
+#### _IAboutInternationalization_ interface properties
 
 The table below describes the properties of the [IAboutInternationalization](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L7) interface:
 
@@ -52,7 +52,7 @@ The table below describes the properties of the [IAboutInternationalization](htt
 | [language](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L8) | String | Must contain a valid [LOCALE_ID](https://angular.io/api/core/LOCALE_ID) value  |
 | [description](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L9) | String | The profile text description per language |
 
-#### IAboutMedia interface properties
+#### _IAboutMedia_ interface properties
 
 The table below describes the properties of the [IAboutMedia](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L12) interface:
 
