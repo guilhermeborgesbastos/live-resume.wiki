@@ -41,7 +41,7 @@ The _Posts_ component uses the [posts-interfaces.ts](https://github.com/guilherm
 | date | String | ✔️ |
 | internationalization | [IPostInternationalization](https://github.com/guilhermeborgesbastos/live-resume/blob/c9d4f3bea0a694287fc3b9a81ff22640939d8dc5/src/app/posts/posts-interfaces.ts#L8) | ✔️ |
 
-#### _IAboutInternationalization_ interface properties
+#### _IPostInternationalization_ interface properties
 
 The table below describes the properties of the [IPostInternationalization](https://github.com/guilhermeborgesbastos/live-resume/blob/c9d4f3bea0a694287fc3b9a81ff22640939d8dc5/src/app/posts/posts-interfaces.ts#L8) interface:
 
