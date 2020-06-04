@@ -137,13 +137,13 @@ In order to update the `About Me` profile picture, go to the [about.component.sc
 
 Access the [about.json:12](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/assets/data/about.json#L12) and update the JSON accordingly to your expectations:
 
-> In case of doubt, read about the [IAboutMedia interface properties](iaboutmedia-interface-properties).
+> In case of doubt, read about the [IAboutMedia interface properties](Customizing-the-About-section#iaboutmedia-interface-properties).
 
 ## Updating hobbies
 
-Access the [about.json:29](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/assets/data/about.json#L12) and update the JSON accordingly to your expectations:
+Access the [about.json:29](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/assets/data/about.json#L29) and update the JSON accordingly to your expectations:
 
-> In case of doubt, read about the [IAboutHobby interface properties](iabouthobby-interface-properties).
+> In case of doubt, read about the [IAboutHobby interface properties](Customizing-the-About-section#iabouthobby-interface-properties).
 
 ## Updating _About me_ text elements
 
