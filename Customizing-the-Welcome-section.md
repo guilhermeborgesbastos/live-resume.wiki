@@ -1,1 +1,28 @@
-# in progress...
+[< Applying Customizations page](applying-customizations)
+
+This Wiki page will lead you through the customization of the **Welcome** section. In case of issues, feel free to enter in our community on [![Gitter](https://badges.gitter.im/live-resume/community.svg)](https://gitter.im/live-resume/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge) and post your questions.
+
+## Welcome component
+
+![Welcome Preview Image](https://github.com/guilhermeborgesbastos/live-resume/blob/master/markdown/welcome-preview.jpg?raw=true)
+
+The entire code that belongs to the Welcome component can be found [here](https://github.com/guilhermeborgesbastos/live-resume/tree/master/src/app/welcome):
+```
+/src/app/welcome
+```
+
+### Component schema
+
+The Welcome component files are based on the schema below:
+
+| File  |  Description |
+|---|---|
+| welcome.molule.ts | A `@NgModule` used to encapsulation |
+| welcome.component.html | Contains the view template |
+| welcome.component.scss | Contains the styles |
+| welcome.component.responsivity.scss | Contains the responsive styles |
+| welcome.component.ts | Contains the component's logic |
+| welcome-background | A folder containing the welcome's background child component |
+| welcome-dialog| A folder containing the welcome's dialog child component |
+
+## Customizing the caricature
