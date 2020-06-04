@@ -135,4 +135,4 @@ In order to update the `About Me` profile picture, go to the [about.component.sc
 
 ## Updating _About me_ text contents
 
-All the text content is placed into a single JSON [file](https://github.com/guilhermeborgesbastos/live-resume/blob/master/src/assets/data/about.json), placed in the `src/assets/data/about.json`. By updating the JSON file, the _About me_ section will reflect those changes.
+All the _About me_ text profile is placed into a single JSON file [about.json:1](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/assets/data/about.json#L2) at `src/assets/data/about.json`. By updating the JSON file, the _About me_ section will reflect those changes.
