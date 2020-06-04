@@ -141,7 +141,7 @@ Access the [about.json:12](https://github.com/guilhermeborgesbastos/live-resume/
 
 ## Updating hobbies
 
-Access the [about.json:12](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/assets/data/about.json#L12) and update the JSON accordingly to your expectations:
+Access the [about.json:29](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/assets/data/about.json#L12) and update the JSON accordingly to your expectations:
 
 > In case of doubt, read about the [IAboutHobby interface properties](iabouthobby-interface-properties).
 
