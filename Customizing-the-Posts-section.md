@@ -48,8 +48,8 @@ The table below describes the properties of the [IPostInternationalization](http
 | Property Name | Type | Description |
 |:---:|:---:|---|
 | [language](https://github.com/guilhermeborgesbastos/live-resume/blob/c9d4f3bea0a694287fc3b9a81ff22640939d8dc5/src/app/posts/posts-interfaces.ts#L9) | String | Must contain a valid [LOCALE_ID](https://angular.io/api/core/LOCALE_ID) value |
-| [title](https://github.com/guilhermeborgesbastos/live-resume/blob/c9d4f3bea0a694287fc3b9a81ff22640939d8dc5/src/app/posts/posts-interfaces.ts#L10) | String | The posts title description per language |
-| [description](https://github.com/guilhermeborgesbastos/live-resume/blob/c9d4f3bea0a694287fc3b9a81ff22640939d8dc5/src/app/posts/posts-interfaces.ts#L11) | String | The posts text description per language |
+| [title](https://github.com/guilhermeborgesbastos/live-resume/blob/c9d4f3bea0a694287fc3b9a81ff22640939d8dc5/src/app/posts/posts-interfaces.ts#L10) | String | The post title description per language |
+| [description](https://github.com/guilhermeborgesbastos/live-resume/blob/c9d4f3bea0a694287fc3b9a81ff22640939d8dc5/src/app/posts/posts-interfaces.ts#L11) | String | The post text description per language |
 
 **Preview & JSON example**
 
