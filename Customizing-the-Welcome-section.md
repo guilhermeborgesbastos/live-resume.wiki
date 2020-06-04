@@ -68,4 +68,43 @@ All the skill icons are basic `<img>` tags, in order to update them, it is just 
 
 ## Customizing the dialog phrases
 
-The dialog component has a [directive](https://github.com/guilhermeborgesbastos/live-resume/tree/master/src/app/welcome/welcome-dialog/welcome-dialog-typing) that is in charge of displaying the phrases in the dialog frame.
+The dialog component has a [directive](https://github.com/guilhermeborgesbastos/live-resume/tree/master/src/app/welcome/welcome-dialog/welcome-dialog-typing) that is in charge of displaying the phrases in the dialog frame. In order to update the phrases displayed in the dialog, its just necessary to update the `data` property in the [view file](https://github.com/guilhermeborgesbastos/live-resume/blob/d3dc0601ddf30170dce2265fa68564b244925702/src/app/welcome/welcome-dialog/welcome-dialog.component.html#L11).
+
+```html
+<span
+    class="txt-rotate" 
+    typingAnimation
+    [phrasePeriod]="2000"
+    [startDelay]="1500"
+    [typeSpeed]="200"
+    [data]='[
+        { 
+            "language": "pt",
+            "phrases": [ "Meu nome é Guilherme.", "Seja bem-vindo(a) ao meu resumo online.", "Abaixo, você me conhecerá melhor... :)" ]
+        },
+        { 
+            "language": "en",
+            "phrases": [ "My name is Guilherme.", "Be welcome to my Live Resume.", "Down below, you will know me better... :)" ]
+        }
+    ]'></span>
+```
+
+### Directive properties
+
+As you probably noticed, there are four properties in the [typingAnimation](https://github.com/guilhermeborgesbastos/live-resume/tree/master/src/app/welcome/welcome-dialog/welcome-dialog-typing) directive. Follow the table description of each property:
+
+| Property  |  Description |
+|---|---|
+| phrasePeriod | The period in milliseconds between the phrases transitions  |
+| startDelay | The delay in milliseconds for starting the typing animation |
+| typeSpeed | The interval in milliseconds between each character typing |
+| data | The dialog phrases per language to be displayed |
+
+#### Data properties
+
+Notice that the `data` property is an array of objects, with the following format:
+
+| Property  |  Description |
+|---|---|
+| language | Must contain a valid [LOCALE_ID](https://angular.io/api/core/LOCALE_ID) value  |
+| phrases | An array of strings per language, containing the individual phases to be displayed |
