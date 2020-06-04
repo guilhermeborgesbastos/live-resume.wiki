@@ -39,6 +39,6 @@ The _About Me_ component used the [about-interfaces.ts]() in order to standardiz
 
 | Property Name | Type Interface | Is Mandatory |
 |---|---|:---:|
-| [internationalization](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L7) | IAboutInternationalization | ✔️ |
-| [medias](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L12) | IAboutMedia | ❌ |
-| [hobbies](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L18) | IAboutHobby | ❌ |
+| internationalization | [IAboutInternationalization](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L7) | ✔️ |
+| medias | [IAboutMedia](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L12) | ❌ |
+| hobbies | [IAboutHobby](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L18) | ❌ |
