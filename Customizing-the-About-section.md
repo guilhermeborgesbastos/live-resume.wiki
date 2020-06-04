@@ -137,7 +137,7 @@ The table below describes the properties of the [IAboutHobby](https://github.com
 
 In order to update the `About Me` profile picture, go to the [about.component.scss:96](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about.component.scss#L96) and update the `background-image: url(...)` with the URL of the desired profile image. 
 
-> P.S: use the `/src/assets`folder for placing your assets.
+> P.S: use the `/src/assets` folder for placing your assets.
 
 ## Updating social media
 
