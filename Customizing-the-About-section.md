@@ -31,7 +31,7 @@ The _About Me_ section is **built dynamically**, in case of keeping the original
 
 ### Understanding each interface
 
-The _About Me_ component uses the [about-interfaces.ts]() in order to standardize the inputs coming from the `src/assets/data/about.json`. Below, it's described the structure of each property in the `IAbout` [interface](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L1).
+The _About Me_ component uses the [about-interfaces.ts](https://github.com/guilhermeborgesbastos/live-resume/blob/master/src/app/about/about-interfaces.ts) in order to standardize the inputs coming from the `src/assets/data/about.json`. Below, it's described the structure of each property in the `IAbout` [interface](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L1).
 
 | Property Name | Type Interface | Is Mandatory |
 |---|---|:---:|
