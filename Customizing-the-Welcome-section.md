@@ -41,4 +41,7 @@ The caricature size is `550x780 pixels`. Be careful with its weight, heavy resou
 
 ### Where can I do my caricature?
 
-Several people asked me about the caricature service, I did my caricature on [Caricature Master](https://www.caricaturemaster.com/). They did a great job, fair price with great quality.
+Several people asked me about the caricature service. I did my caricature on [Caricature Master](https://www.caricaturemaster.com/). They did a great job, fair price with great quality.
+
+## Customizing the background skill icons
+
