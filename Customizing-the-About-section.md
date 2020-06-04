@@ -73,7 +73,9 @@ The table below describes the properties of the [IAboutMedia](https://github.com
 | [title](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L14) | String | The value displayed in the `alt` attribute of the icon |
 | [http](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L15) | String | The HTTP address used in the anchor that wraps the icon |
 
-**JSON example**
+** Preview and JSON example**
+
+![about-social-media-preview](https://github.com/guilhermeborgesbastos/live-resume/blob/master/markdown/about-social-media-preview.png)
 
 ```json
 "medias": [        
@@ -104,7 +106,9 @@ The table below describes the properties of the [IAboutHobby](https://github.com
 | [icon](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L19) | String | The hobby icon according to the [Font Awesome catalog](https://www.w3schools.com/icons/fontawesome_icons_brand.asp) |
 | [title](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L20) | String | The value displayed in the `alt` attribute of the icon |
 
-**JSON example**
+** Preview and JSON example**
+
+![about-hobbies-preview](https://github.com/guilhermeborgesbastos/live-resume/blob/master/markdown/about-hobbies-preview.png)
 
 ```json
 "hobbies": [        
