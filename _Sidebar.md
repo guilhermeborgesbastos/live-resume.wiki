@@ -1,7 +1,7 @@
 * [Home](home)
 * [Getting Started](getting-started)
   * [Prerequisite](getting-started#prerequisite)
-  * [Installing and executing locally](getting-started#how-to-install-and-execute-locally)
+  * [Installing and executing](getting-started#how-to-install-and-execute-locally)
 * [Applying Customizations](applying-customizations)
   * [Adobe XD template](applying-customizations#downloading-adobe-xd-template)
   * [Template sections](applying-customizations#template-topics)
