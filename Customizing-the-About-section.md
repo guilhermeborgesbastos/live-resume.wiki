@@ -95,7 +95,7 @@ The table below describes the properties of the [IAboutMedia](https://github.com
 ]
 ```
 
-* _IAboutHobby_ interface properties
+#### _IAboutHobby_ interface properties
 
 The table below describes the properties of the [IAboutHobby](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L18) interface:
 
