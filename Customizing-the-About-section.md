@@ -33,7 +33,7 @@ In order to update the `About Me` profile picture, go to the [about.component.sc
 
 All the text content is placed into a single JSON [file](https://github.com/guilhermeborgesbastos/live-resume/blob/master/src/assets/data/about.json), placed in the `src/assets/data/about.json`.
 
-### 
+### Used interfaces
 
 The _About Me_ component used the [about-interfaces.ts]() in order to standardize the inputs coming from the `src/assets/data/about.json`. Below it's described the structure of each property in the `IAbout` [interface](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L1).
 
