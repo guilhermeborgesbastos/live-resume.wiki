@@ -34,6 +34,16 @@ The **Welcome Background child component** files are based on the schema below:
 | welcome-background.component.responsivity.scss | Contains the responsive styles |
 | welcome-background.component.ts | Contains the component's logic |
 
+The **Welcome Dialog child component** files are based on the schema below:
+
+| File  |  Description |
+|---|---|
+| welcome-dialog.component.html | Contains the view template |
+| welcome-dialog.component.scss | Contains the styles |
+| welcome-dialog.component.responsivity.scss | Contains the responsive styles |
+| welcome-dialog.component.ts | Contains the component's logic |
+| welcome-dialog-typing | A folder containing the welcome's dialog typing directive |
+
 ## Customizing the caricature
 
 The caricature and avatar can be easily replaced by another `<img>`, just by replacing the value of the `src` attribute of the `<img>` tag in the [welcome.component.html](https://github.com/guilhermeborgesbastos/live-resume/blob/d3dc0601ddf30170dce2265fa68564b244925702/src/app/welcome/welcome.component.html#L4):
