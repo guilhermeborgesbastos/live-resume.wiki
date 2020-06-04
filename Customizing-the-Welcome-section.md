@@ -44,7 +44,7 @@ The caricature and avatar can be easily replaced by another `<img>`, just by rep
 ...
 ```
 
-## Caricature dimension and weight
+### Caricature dimension and weight
 
 The caricature size is `550x780 pixels`. Be careful with its weight, heavy resources will slow down your website, jeopardize the user experience, and decrease your SEO index. On production mode, it is good to consider using [CDN](https://cloud.google.com/cdn/) and [GZIP](https://www.gzip.org/).
 
