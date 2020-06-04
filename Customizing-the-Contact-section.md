@@ -22,3 +22,23 @@ The **Posts component** files are based on the schema below:
 | contact.component.scss | Contains the styles |
 | contact.component.responsivity.scss | Contains the responsive styles |
 | contact.component.ts | Contains the component's logic |
+
+***
+
+## Updating contact info
+
+Access the [contact template file](https://github.com/guilhermeborgesbastos/live-resume/blob/1ac04ea0132eccfe864664194e7f0efd83592850/src/app/contact/contact.component.ts#L65) and update the value of the variables `name`, `email`, `phone` and `location`:
+
+```javascript
+...
+ngOnInit(): void {
+    this.name = "Your name";
+    this.email = "your-email@gmail.com";
+    this.phone = "+1 (xxx) xxx-xx-xx"; // optional, hide it from the resume by setting its value as empty "".
+    this.location = "your location";
+}
+...
+```
+
+### Preview
+
