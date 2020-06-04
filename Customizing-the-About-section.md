@@ -185,4 +185,4 @@ Access the [about.json](https://github.com/guilhermeborgesbastos/live-resume/blo
 ]
 ```
 
-> In case of doubt, read about the [IAboutInternationalization interface properties](Customizing-the-About-section#iaboutinternationalization-interface-properties).
+> In case of doubt read about the [IAboutInternationalization interface properties](Customizing-the-About-section#iaboutinternationalization-interface-properties).
