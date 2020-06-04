@@ -51,3 +51,13 @@ The table below describes the properties of the [IAboutInternationalization](htt
 |---|:---:|---|
 | language | String | Must contain a valid [LOCALE_ID](https://angular.io/api/core/LOCALE_ID) value  |
 | description | String | The profile text description per language |
+
+#### IAboutMedia interface properties
+
+The table below describes the properties of the [IAboutMedia](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L12) interface:
+
+| Property  | Type | Description |
+|---|:---:|---|
+| icon| String | The icon description according to the [Font Awesome catalog](https://www.w3schools.com/icons/fontawesome_icons_brand.asp) |
+| title| String | The value displayed in the `alt` attribute of the icon |
+| http| String | The HTTP address used in the anchor that wraps the icon |
