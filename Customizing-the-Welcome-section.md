@@ -26,3 +26,15 @@ The Welcome component files are based on the schema below:
 | welcome-dialog| A folder containing the welcome's dialog child component |
 
 ## Customizing the caricature
+
+The caricature and avatar can be easily replaced by another `<img>`, just by replacing the value of the `src` attribute of the `<img>` tag in the [welcome.component.html](https://github.com/guilhermeborgesbastos/live-resume/blob/d3dc0601ddf30170dce2265fa68564b244925702/src/app/welcome/welcome.component.html#L4):
+
+```html
+...
+<img loading="lazy" class="illustration" src="[your-new-img-address]" alt="[your-new-alt-value]"/>
+...
+```
+
+### Where can I do my caricature?
+
+Several people asked me about the caricature service, I did my caricature on [Caricature Master](https://www.caricaturemaster.com/). They did a great job, fair price with great quality.
