@@ -16,7 +16,7 @@ The entire code that belongs to the About component can be found [here](https://
 The **About component** files are based on the schema below:
 
 | File  |  Description |
-|:---:|---|
+|---|---|
 | about-interfaces.ts | Contains the `interfaces` used to standardize inputs |
 | about.component.html | Contains the view template |
 | about.component.scss | Contains the styles |
