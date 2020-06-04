@@ -34,12 +34,12 @@ The _Posts_ section is **built dynamically**, in case of keeping the original st
 
 The _Posts_ component uses the [posts-interfaces.ts](https://github.com/guilhermeborgesbastos/live-resume/blob/master/src/app/posts/posts-interfaces.ts) in order to standardize the inputs coming from the `src/assets/data/posts.json`. Below, it's described the structure of each property in the [IPost](https://github.com/guilhermeborgesbastos/live-resume/blob/c9d4f3bea0a694287fc3b9a81ff22640939d8dc5/src/app/posts/posts-interfaces.ts#L1) interface.
 
-| Property Name | Type | Is Mandatory |
-|---|:---:|:---:|
-| thumbnail | String | ✔️ |
-| http | String | ✔️ |
-| date | String | ✔️ |
-| internationalization | [IPostInternationalization](https://github.com/guilhermeborgesbastos/live-resume/blob/c9d4f3bea0a694287fc3b9a81ff22640939d8dc5/src/app/posts/posts-interfaces.ts#L8) | ✔️ |
+| Property Name | Type | Is Mandatory | Description |
+|---|:---:|:---:|---|
+| thumbnail | String | ✔️ | The thumbnail picture of the post |
+| http | String | ✔️ | The URL of the post |
+| date | String | ✔️ | The date of the post |
+| internationalization | [IPostInternationalization](https://github.com/guilhermeborgesbastos/live-resume/blob/c9d4f3bea0a694287fc3b9a81ff22640939d8dc5/src/app/posts/posts-interfaces.ts#L8) | ✔️ | Array of [IPostInternationalization](Customizing-the-Posts-section#ipostinternationalization-interface-properties) |
 
 #### _IPostInternationalization_ interface properties
 
