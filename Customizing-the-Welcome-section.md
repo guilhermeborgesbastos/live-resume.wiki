@@ -13,7 +13,7 @@ The entire code that belongs to the Welcome component can be found [here](https:
 
 ### Component schema
 
-The Welcome component files are based on the schema below:
+The **Welcome component** files are based on the schema below:
 
 | File  |  Description |
 |---|---|
@@ -24,6 +24,15 @@ The Welcome component files are based on the schema below:
 | welcome.component.ts | Contains the component's logic |
 | welcome-background | A folder containing the welcome's background child component |
 | welcome-dialog| A folder containing the welcome's dialog child component |
+
+The **Welcome Background child component** files are based on the schema below:
+
+| File  |  Description |
+|---|---|
+| welcome-background.component.html | Contains the view template |
+| welcome-background.component.scss | Contains the styles |
+| welcome-background.component.responsivity.scss | Contains the responsive styles |
+| welcome-background.component.ts | Contains the component's logic |
 
 ## Customizing the caricature
 
@@ -45,18 +54,4 @@ Several people asked me about the caricature service. I did my caricature on [Ca
 
 ## Customizing the background skill icons
 
-The entire code that belongs to the Welcome Background child component can be found [here](https://github.com/guilhermeborgesbastos/live-resume/tree/master/src/app/welcome/welcome-background):
-```
-/src/app/welcome/welcome-background
-```
-
-### Child Component schema
-
-The Welcome Background component files are based on the schema below:
-
-| File  |  Description |
-|---|---|
-| welcome-background.component.html | Contains the view template |
-| welcome-background.component.scss | Contains the styles |
-| welcome-background.component.responsivity.scss | Contains the responsive styles |
-| welcome-background.component.ts | Contains the component's logic |
+All the skill icons are basic `<img>` tags, in order to update them, it is just necessary to replace the `src` attribute with the path of the desired resource _(.svg, .png, etc...)_ and the `alt` attribute with its new value. The file target of the changes can be found [here](https://github.com/guilhermeborgesbastos/live-resume/blob/master/src/app/welcome/welcome-background/welcome-background.component.html).
