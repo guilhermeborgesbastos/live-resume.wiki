@@ -16,7 +16,7 @@ The entire code that belongs to the About component can be found [here](https://
 The **About component** files are based on the schema below:
 
 | File  |  Description |
-|---|---|
+|:---:|---|
 | about-interfaces.ts | Contains the `interfaces` used to standardize inputs |
 | about.component.html | Contains the view template |
 | about.component.scss | Contains the styles |
@@ -44,7 +44,7 @@ The _About Me_ component uses the [about-interfaces.ts]() in order to standardiz
 The table below describes the properties of the [IAboutInternationalization](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L7) interface:
 
 | Property Name | Type | Description |
-|---|:---:|---|
+|:---:|:---:|---|
 | [language](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L8) | String | Must contain a valid [LOCALE_ID](https://angular.io/api/core/LOCALE_ID) value  |
 | [description](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L9) | String | The profile text description per language |
 
@@ -68,7 +68,7 @@ The table below describes the properties of the [IAboutInternationalization](htt
 The table below describes the properties of the [IAboutMedia](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L12) interface:
 
 | Property Name  | Type | Description |
-|---|:---:|---|
+|:---:|:---:|---|
 | [icon](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L13) | String | The social media icon according to the [Font Awesome catalog](https://www.w3schools.com/icons/fontawesome_icons_brand.asp) |
 | [title](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L14) | String | The value displayed in the `alt` attribute of the icon |
 | [http](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L15) | String | The HTTP address used in the anchor that wraps the icon |
@@ -100,7 +100,7 @@ The table below describes the properties of the [IAboutMedia](https://github.com
 The table below describes the properties of the [IAboutHobby](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L18) interface:
 
 | Property Name  | Type | Description |
-|---|:---:|---|
+|:---:|:---:|---|
 | [icon](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L19) | String | The hobby icon according to the [Font Awesome catalog](https://www.w3schools.com/icons/fontawesome_icons_brand.asp) |
 | [title](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L20) | String | The value displayed in the `alt` attribute of the icon |
 
