@@ -25,7 +25,9 @@ The **About component** files are based on the schema below:
 
 ## Understanding the component structure
 
-The _About Me_ section is **built dynamically**, in case of keeping the original structure, no _coding_ is required, it is only required a few changes on the [about.json](https://github.com/guilhermeborgesbastos/live-resume/blob/master/src/assets/data/about.json) file. In order to avoid issues and re-work, make sure to understand the JSON file data structure in the next topics.
+The _About Me_ section is **built dynamically**, in case of keeping the original structure, no _coding_ is required. For content customization, it is only required a few changes on the [about.json](https://github.com/guilhermeborgesbastos/live-resume/blob/master/src/assets/data/about.json) file. 
+
+**In order to avoid issues and re-work, make sure to understand the JSON file data structure in the next topics.**
 
 ### Understanding each interface
 
