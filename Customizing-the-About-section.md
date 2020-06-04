@@ -106,7 +106,7 @@ The table below describes the properties of the [IAboutHobby](https://github.com
 | [icon](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L19) | String | The hobby icon according to the [Font Awesome catalog](https://www.w3schools.com/icons/fontawesome_icons_brand.asp) |
 | [title](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L20) | String | The value displayed in the `alt` attribute of the icon |
 
-** Preview and JSON example**
+**Preview and JSON example**
 
 ![about-hobbies-preview](https://github.com/guilhermeborgesbastos/live-resume/blob/master/markdown/about-hobbies-preview.png)
 
@@ -130,6 +130,8 @@ The table below describes the properties of the [IAboutHobby](https://github.com
     }
 ]
 ```
+
+***
 
 ## Updating the profile picture
 
