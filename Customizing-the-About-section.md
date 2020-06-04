@@ -33,7 +33,7 @@ In order to update the `About Me` profile picture, go to the [about.component.sc
 
 All the text content is placed into a single JSON [file](https://github.com/guilhermeborgesbastos/live-resume/blob/master/src/assets/data/about.json), placed in the `src/assets/data/about.json`.
 
-### Used interfaces
+### Understanding each interface
 
 The _About Me_ component used the [about-interfaces.ts]() in order to standardize the inputs coming from the `src/assets/data/about.json`. Below it's described the structure of each property in the `IAbout` [interface](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L1).
 
@@ -42,3 +42,12 @@ The _About Me_ component used the [about-interfaces.ts]() in order to standardiz
 | internationalization | [IAboutInternationalization](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L7) | ✔️ |
 | medias | [IAboutMedia](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L12) | ❌ |
 | hobbies | [IAboutHobby](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L18) | ❌ |
+
+#### IAboutInternationalization interface properties
+
+The table below describes the properties of the [IAboutInternationalization](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L7) interface:
+
+| Property  | Type | Description |
+|---|:---:|---|
+| language | String | Must contain a valid [LOCALE_ID](https://angular.io/api/core/LOCALE_ID) value  |
+| description | String | The profile text description per language |
