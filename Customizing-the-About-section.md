@@ -73,7 +73,7 @@ The table below describes the properties of the [IAboutMedia](https://github.com
 | [title](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L14) | String | The value displayed in the `alt` attribute of the icon |
 | [http](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L15) | String | The HTTP address used in the anchor that wraps the icon |
 
-** Preview and JSON example**
+**Preview and JSON example**
 
 ![about-social-media-preview](https://github.com/guilhermeborgesbastos/live-resume/blob/master/markdown/about-social-media-preview.png)
 
