@@ -47,17 +47,17 @@ The _About Me_ component used the [about-interfaces.ts]() in order to standardiz
 
 The table below describes the properties of the [IAboutInternationalization](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L7) interface:
 
-| Property  | Type | Description |
+| Property Name | Type | Description |
 |---|:---:|---|
-| language | String | Must contain a valid [LOCALE_ID](https://angular.io/api/core/LOCALE_ID) value  |
-| description | String | The profile text description per language |
+| [language](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L8) | String | Must contain a valid [LOCALE_ID](https://angular.io/api/core/LOCALE_ID) value  |
+| [description](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L9) | String | The profile text description per language |
 
 #### IAboutMedia interface properties
 
 The table below describes the properties of the [IAboutMedia](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L12) interface:
 
-| Property  | Type | Description |
+| Property Name  | Type | Description |
 |---|:---:|---|
-| icon| String | The icon description according to the [Font Awesome catalog](https://www.w3schools.com/icons/fontawesome_icons_brand.asp) |
-| title| String | The value displayed in the `alt` attribute of the icon |
-| http| String | The HTTP address used in the anchor that wraps the icon |
+| [icon](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L13) | String | The icon description according to the [Font Awesome catalog](https://www.w3schools.com/icons/fontawesome_icons_brand.asp) |
+| [title](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L14) | String | The value displayed in the `alt` attribute of the icon |
+| [http](https://github.com/guilhermeborgesbastos/live-resume/blob/2fc33e1de368f366ce1797a5506df4a73e4afd25/src/app/about/about-interfaces.ts#L15) | String | The HTTP address used in the anchor that wraps the icon |
