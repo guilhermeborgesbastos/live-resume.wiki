@@ -6,7 +6,7 @@ This Wiki page will lead you through the customization of the sections of the 'L
 
 ![Header Preview Image](https://github.com/guilhermeborgesbastos/live-resume/blob/master/markdown/header-preview.jpg?raw=true)
 
-The entire code that belongs to the Header can be found at [see on GitHub](https://github.com/guilhermeborgesbastos/live-resume/tree/master/src/app/header):
+The entire code that belongs to the Header can be found [here](https://github.com/guilhermeborgesbastos/live-resume/tree/master/src/app/header):
 ```
 /src/app/header
 ```
