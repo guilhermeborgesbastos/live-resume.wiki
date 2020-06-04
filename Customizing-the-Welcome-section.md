@@ -102,7 +102,7 @@ As you probably noticed, there are four properties in the [typingAnimation](http
 
 #### Data properties
 
-Notice that the `data` property is an array of objects, with the following format:
+Notice that the `data` property is an array of objects, with the following structure:
 
 | Property  |  Description |
 |---|---|
