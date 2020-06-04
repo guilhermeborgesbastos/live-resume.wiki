@@ -23,7 +23,7 @@ The **About component** files are based on the schema below:
 | about.component.responsivity.scss | Contains the responsive styles |
 | about.component.ts | Contains the component's logic |
 
-## Understanding the component structure
+### Understanding the component structure
 
 The _About Me_ section is **built dynamically**, in case of keeping the original structure, no _coding_ is required. For content customization, it is only required a few changes on the [about.json](https://github.com/guilhermeborgesbastos/live-resume/blob/master/src/assets/data/about.json) file. 
 
