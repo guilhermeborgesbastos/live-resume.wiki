@@ -1,1 +1,24 @@
-# in progress...
+[< Applying Customizations page](applying-customizations)
+
+This Wiki page will lead you through the customization of the **About** section. In case of issues, feel free to enter in our community on [![Gitter](https://badges.gitter.im/live-resume/community.svg)](https://gitter.im/live-resume/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge) and post your questions.
+
+# About component customizations
+
+![Welcome Preview Image](https://github.com/guilhermeborgesbastos/live-resume/blob/master/markdown/about-preview.jpg?raw=true)
+
+The entire code that belongs to the About component can be found [here](https://github.com/guilhermeborgesbastos/live-resume/tree/master/src/app/about):
+```
+/src/app/about
+```
+
+## Component schema
+
+The **About component** files are based on the schema below:
+
+| File  |  Description |
+|---|---|
+| about-interfaces.ts | Contains the `interfaces` used to standardize inputs |
+| about.component.html | Contains the view template |
+| about.component.scss | Contains the styles |
+| about.component.responsivity.scss | Contains the responsive styles |
+| about.component.ts | Contains the component's logic |
