@@ -61,3 +61,7 @@ const routes: Routes = [
   { path: '**', redirectTo: '/page-not-found' }
 ];
 ```
+
+## Code cleaning up
+
+After applying the topics above, you are ready to do a cleaning up on the code, removing the unused code from the deleted sections/components.
