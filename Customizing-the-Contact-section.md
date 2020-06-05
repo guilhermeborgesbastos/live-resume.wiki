@@ -25,9 +25,11 @@ The **Posts component** files are based on the schema below:
 
 ***
 
-## Updating Firebase info **[ IMPORTANT ]**
+## Updating Firebase info
 
-The contact form used Firestore from `Firebase` to store the form submissions. Follow the next steps in order to set up your Firebase credentials:
+> *This step is mandatory in order to enable the contact form.*
+
+The contact form uses Firestore from `Firebase` to store the form submissions. Follow the next steps in order to set up your Firebase credentials:
 
 ### Create/Use Firebase account
 
