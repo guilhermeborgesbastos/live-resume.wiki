@@ -18,3 +18,9 @@ To remove the link from the header go to the [header template file](https://gith
     <li><a (click)="resetMenu()" href="#contact" i18n="nav@@contact" itemprop="url"><span itemprop="name">Contact</span></a></li>
 </ul>
 ```
+
+### Preview
+
+Notice that the _posts menu_ has been removed:
+
+![Welcome Preview Image](https://github.com/guilhermeborgesbastos/live-resume/blob/master/markdown/remove-posts-section-header-preview.png?raw=true)
