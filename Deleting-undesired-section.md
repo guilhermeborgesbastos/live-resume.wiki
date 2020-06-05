@@ -14,7 +14,9 @@ To remove the link from the header go to the [header template file](https://gith
 <ul>
     <li><a (click)="resetMenu()" href="#about" i18n="nav@@aboutMe" itemprop="url"><span itemprop="name">About me</span></a></li>
     <li><a (click)="resetMenu()" href="#experience" i18n="nav@@experiences" itemprop="url"><span itemprop="name">Experiences</span></a></li>
-    <!-- <li><a (click)="resetMenu()" href="#posts" i18n="nav@@posts" itemprop="url"><span itemprop="name">Posts</span></a></li> // Removed section -->
+    <!--  // Removed section below:
+    <li><a (click)="resetMenu()" href="#posts" i18n="nav@@posts" itemprop="url"><span itemprop="name">Posts</span></a></li>
+    -->
     <li><a (click)="resetMenu()" href="#contact" i18n="nav@@contact" itemprop="url"><span itemprop="name">Contact</span></a></li>
 </ul>
 ```
@@ -23,4 +25,22 @@ To remove the link from the header go to the [header template file](https://gith
 
 Notice that the _posts menu_ has been removed:
 
-![Welcome Preview Image](https://github.com/guilhermeborgesbastos/live-resume/blob/master/markdown/remove-posts-section-header-preview.png?raw=true)
+![remove-posts-section-header-preview](https://github.com/guilhermeborgesbastos/live-resume/blob/master/markdown/remove-posts-section-header-preview.png?raw=true)
+
+## Removing the section component from the main template
+
+It's also necessary to remove the component from the [resume template](), in this example, the _posts_ component:
+
+```html
+<app-header [activeSection]="activeSection" [pageXOffset]="pageXOffset" [ngClass]="{'sticky' : isSticky}"></app-header>
+<app-welcome in-viewport [pageYOffset]="pageYOffset" (inViewport)="onViewport($event.value, 'welcome')"></app-welcome>
+<app-about  in-viewport [pageYOffset]="pageYOffset" (inViewport)="onViewport($event.value, 'about')"></app-about>
+<app-experience in-viewport [pageYOffset]="pageYOffset" (inViewport)="onViewport($event.value, 'experience')"></app-experience>
+<!-- Removed component below:
+<app-posts in-viewport [pageYOffset]="pageYOffset" (inViewport)="onViewport($event.value, 'posts')"></app-posts>
+-->
+<app-contact in-viewport [pageYOffset]="pageYOffset" (inViewport)="onViewport($event.value, 'contact')"></app-contact>
+<app-footer></app-footer>
+```
+
+After that, the **posts** section is not rendered in the resume template.
