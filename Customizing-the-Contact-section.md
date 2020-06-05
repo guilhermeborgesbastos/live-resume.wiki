@@ -49,7 +49,11 @@ var firebaseConfig = {
 };
 ```
 
-Go to the [environments.ts](https://github.com/guilhermeborgesbastos/live-resume/blob/master/src/environments/environment.ts) file, paste the `firebaseConfig` information and save it.
+Go to the [environments.ts](https://github.com/guilhermeborgesbastos/live-resume/blob/01c1259d089849c49e4b49b38b362e4375f335b0/src/environments/environment.ts#L5) file, paste the `firebaseConfig` information and save it.
+
+After that, refresh the application, fill and submit the contact form. Go to the [Firebase Console](https://console.firebase.google.com/) and open the Database tab, on the sidebar. You should see a new `document` in the `contacts` collection:
+
+![contact-firebase-preview](https://github.com/guilhermeborgesbastos/live-resume/blob/master/markdown/contact-firebase-preview.jpg)
 
 ## Updating contact info
 
