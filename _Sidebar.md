@@ -33,5 +33,4 @@
   * [Schema.org update](applying-customizations#schemaorg-topics)
     * [Updating structured data](updating-structured-data)
   * [Firebase updates](Customizing-the-Contact-section#set-up-firebase-account)
-  * [Analytics updates](applying-customizations#analytics-topics)
-    * [Updating the Analytics account](updating-the-analytics-account)
+  * [Analytics updates](updating-the-analytics-account)
