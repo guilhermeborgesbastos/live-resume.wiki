@@ -47,7 +47,7 @@ After that, the **posts** section is not rendered in the resume template.
 
 ## Updating the router
 
-The [Routing file](https://github.com/guilhermeborgesbastos/live-resume/blob/1e5d2cd471e7171529b57f961209dc131a8d6cca/src/app/app-routing.module.ts#L11) also need to be updated:
+The [Routing file](https://github.com/guilhermeborgesbastos/live-resume/blob/1e5d2cd471e7171529b57f961209dc131a8d6cca/src/app/app-routing.module.ts#L11) also needs to be updated in order to reflect the deletions in the resume's section(s):
 
 ```javascript
 const routes: Routes = [
