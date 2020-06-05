@@ -31,7 +31,7 @@ The **Posts component** files are based on the schema below:
 
 The contact form uses _Firestore_ from `Firebase` to store the form submissions. Follow the next steps in order to set up your Firebase credentials:
 
-### Create/Use Firebase account
+### Set up Firebase account
 
 On this [official link](https://firebase.google.com/docs/web/setup), do **steps 1 and 2 only**, which explains the necessary steps for the creation of a Firebase account. As soon as you reach the point where Firebase provides the `firebaseConfig` information, copy this information and keep it:
 
