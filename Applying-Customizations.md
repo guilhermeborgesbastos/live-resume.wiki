@@ -21,7 +21,7 @@ The Adobe XD template file can be downloaded [here](https://drive.google.com/fil
 * [Updating structured data](updating-structured-data);
 
 ## Firebase topics
-* [Updating the Firebase account](updating-the-firebase-account);
+* [Updating the Firebase account](Customizing-the-Contact-section#set-up-firebase-account);
 
 ## Analytics topics
 * [Updating the Analytics account](updating-the-analytics-account);
