@@ -49,7 +49,7 @@ var firebaseConfig = {
 };
 ```
 
-Go to the [environments.ts](https://github.com/guilhermeborgesbastos/live-resume/blob/master/src/environments/environment.ts) file, and past the `firebaseConfig` information and save it.
+Go to the [environments.ts](https://github.com/guilhermeborgesbastos/live-resume/blob/master/src/environments/environment.ts) file, paste the `firebaseConfig` information and save it.
 
 ## Updating contact info
 
