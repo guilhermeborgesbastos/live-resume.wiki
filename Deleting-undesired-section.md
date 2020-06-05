@@ -6,7 +6,7 @@ This Wiki page will lead you through the necessary steps to remove a section fro
 
 Let's suppose you don't have any post or article published, therefore, you want to remove the **Posts section** from the resume template. In the topics below, the removal of the _posts_ section will be explained:
 
-## Removing the link from the header - nav-bar
+## Removing the link from the header (nav-bar)
 
 To remove the link from the header go to the [header template file](https://github.com/guilhermeborgesbastos/live-resume/blob/1e5d2cd471e7171529b57f961209dc131a8d6cca/src/app/header/header.component.html#L15) and remove the `<li>` element(s) of the deleted section(s), in our this example, the **posts** section is the one that will be removed:
 
@@ -29,7 +29,7 @@ Notice that the _posts menu_ has been removed:
 
 ## Removing the section component from the main template
 
-It's also necessary to remove the component from the [resume template](), in this example, the _posts_ component:
+It's also necessary to remove the component from the [resume template](https://github.com/guilhermeborgesbastos/live-resume/blob/1e5d2cd471e7171529b57f961209dc131a8d6cca/src/app/resume/resume.component.html#L5), in this example, the _posts_ component:
 
 ```html
 <app-header [activeSection]="activeSection" [pageXOffset]="pageXOffset" [ngClass]="{'sticky' : isSticky}"></app-header>
@@ -44,3 +44,20 @@ It's also necessary to remove the component from the [resume template](), in thi
 ```
 
 After that, the **posts** section is not rendered in the resume template.
+
+## Updating the router
+
+The [Routing file](https://github.com/guilhermeborgesbastos/live-resume/blob/1e5d2cd471e7171529b57f961209dc131a8d6cca/src/app/app-routing.module.ts#L11) also need to be updated:
+
+```javascript
+const routes: Routes = [
+  { path: '', component: ResumeComponent},
+  { path: 'about', redirectTo: '/#about'},
+  { path: 'experience', redirectTo: '/#experience'},
+  { path: 'experiences', redirectTo: '/#experience'},
+  /*  Removed fragment
+  { path: 'posts', redirectTo: '/#posts'}, */
+  { path: 'contact', redirectTo: '/#contact'},
+  { path: '**', redirectTo: '/page-not-found' }
+];
+```
