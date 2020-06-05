@@ -12,5 +12,6 @@ The [Schema.org](https://schema.org/) is the attempt of search engines to make s
 
 ##  Updating structured data
 
-Open your preferred code editor, doing a general search on the code, searching for `itemprop`. Change each one according to your custom data:
+Open your preferred code editor, doing a general search on the entire code, searching for `itemprop`. Change each one according to your custom data:
 
+![structured-data-preview](https://github.com/guilhermeborgesbastos/live-resume/blob/master/markdown/structured-data-preview.jpg)
