@@ -29,13 +29,13 @@ The **Posts component** files are based on the schema below:
 
 > *This step is mandatory in order to enable the contact form.*
 
-The contact form uses Firestore from `Firebase` to store the form submissions. Follow the next steps in order to set up your Firebase credentials:
+The contact form uses _Firestore_ from `Firebase` to store the form submissions. Follow the next steps in order to set up your Firebase credentials:
 
 ### Create/Use Firebase account
 
 On this [official link](https://firebase.google.com/docs/web/setup), do **steps 1 and 2 only**, which explains the necessary steps for the creation of a Firebase account. As soon as you reach the point where Firebase provides the `firebaseConfig` information, copy this information and keep it:
 
-**firebaseConfig structure**
+**firebaseConfig example**
 
 ```javascript
 var firebaseConfig = {
@@ -48,6 +48,8 @@ var firebaseConfig = {
   appID: "app-id",
 };
 ```
+
+Go to the [environments.ts](https://github.com/guilhermeborgesbastos/live-resume/blob/master/src/environments/environment.ts) file, and past the `firebaseConfig` information and save it.
 
 ## Updating contact info
 
