@@ -30,7 +30,6 @@
   * [Deleting section](deleting-undesired-section)
   * [Internationalization](applying-customizations#internationalization-topics)
     * [Including a new language](including-a-new-language)
-  * [Schema.org update](applying-customizations#schemaorg-topics)
-    * [Updating structured data](updating-structured-data)
+  * [Schema.org updates](updating-structured-data)
   * [Firebase updates](Customizing-the-Contact-section#set-up-firebase-account)
   * [Analytics updates](updating-the-analytics-account)
