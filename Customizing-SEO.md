@@ -4,7 +4,7 @@ This Wiki page will lead you through the customization of the **SEO** of the `in
 
 ## The _index.html_ SEO customizations
 
-Together with the [Schema.org updates](updating-structured-data) Wiki page changes, the updates below are necessary in order to customize the SEO into the `/src/index.html` file.
+Together with the [Schema.org updates](updating-structured-data) Wiki page changes, the updates below are necessary in order to customize the SEO into the `/src/index.html` [file](https://github.com/guilhermeborgesbastos/live-resume/blob/0ab53e1c089c34c5ce047d93e5b8dd1a32ee14b1/src/index.html).
 
 ### Required SEO customizations
 
