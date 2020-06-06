@@ -12,3 +12,5 @@ Open up the `/src/index.html` [file](https://github.com/guilhermeborgesbastos/li
 
 * Update the HTML `<title>` tag;
 * Update the HTML `<meta >` tags, e.g: `keywords, description, facebook properties, favicons, etc...`;
+
+> In case of doubt regarding the usage of the `<meta>` tags, learn more [here](https://www.w3schools.com/tags/tag_meta.asp).
