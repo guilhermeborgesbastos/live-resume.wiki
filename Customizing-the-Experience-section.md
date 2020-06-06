@@ -45,7 +45,7 @@ The _Experience_ component uses the [experience-interfaces.ts](https://github.co
 | backgroundUrl | string | The city's background image URL | ✔️ |
 | internationalizations | [IExperienceInternationalization](https://github.com/guilhermeborgesbastos/live-resume/blob/4054533b71b350b1ab6d1953f7f51b147f93a832/src/app/experience/experience-interfaces.ts#L13)[ ] | [Read interface description](Customizing-the-Experience-section#iexperienceinternationalization-interface-properties)  | ✔️ |
 
-#### IExperienceInternationalization interface properties
+#### _IExperienceInternationalization_ interface properties
 
 The table below describes the properties of the [IExperienceInternationalization](https://github.com/guilhermeborgesbastos/live-resume/blob/4054533b71b350b1ab6d1953f7f51b147f93a832/src/app/experience/experience-interfaces.ts#L13) interface:
 
@@ -55,4 +55,14 @@ The table below describes the properties of the [IExperienceInternationalization
 | [city](https://github.com/guilhermeborgesbastos/live-resume/blob/4054533b71b350b1ab6d1953f7f51b147f93a832/src/app/experience/experience-interfaces.ts#L15) | String | The internationalized city name per language |
 | [country](https://github.com/guilhermeborgesbastos/live-resume/blob/4054533b71b350b1ab6d1953f7f51b147f93a832/src/app/experience/experience-interfaces.ts#L16) | String | The internationalized country name per language |
 | [role](https://github.com/guilhermeborgesbastos/live-resume/blob/4054533b71b350b1ab6d1953f7f51b147f93a832/src/app/experience/experience-interfaces.ts#L17) | String | The internationalized role name per language |
-| [description](https://github.com/guilhermeborgesbastos/live-resume/blob/4054533b71b350b1ab6d1953f7f51b147f93a832/src/app/experience/experience-interfaces.ts#L17) | String | The internationalized experience description per language |
+| [description](https://github.com/guilhermeborgesbastos/live-resume/blob/4054533b71b350b1ab6d1953f7f51b147f93a832/src/app/experience/experience-interfaces.ts#L18) | String | The internationalized experience description per language |
+
+#### _IExperienceMedia_ interface properties
+
+The table below describes the properties of the [IExperienceMedia](https://github.com/guilhermeborgesbastos/live-resume/blob/4054533b71b350b1ab6d1953f7f51b147f93a832/src/app/experience/experience-interfaces.ts#L21) interface:
+
+| Property Name  | Type | Description |
+|:---:|:---:|---|
+| [icon](https://github.com/guilhermeborgesbastos/live-resume/blob/4054533b71b350b1ab6d1953f7f51b147f93a832/src/app/experience/experience-interfaces.ts#L22) | String | The social media icon according to the [Font Awesome catalog](https://www.w3schools.com/icons/fontawesome_icons_brand.asp) |
+| [title](https://github.com/guilhermeborgesbastos/live-resume/blob/4054533b71b350b1ab6d1953f7f51b147f93a832/src/app/experience/experience-interfaces.ts#L23) | String | The value displayed in the `alt` attribute of the icon |
+| [http](https://github.com/guilhermeborgesbastos/live-resume/blob/4054533b71b350b1ab6d1953f7f51b147f93a832/src/app/experience/experience-interfaces.ts#L24) | String | The HTTP address used in the anchor that wraps the icon |
