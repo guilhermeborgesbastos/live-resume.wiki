@@ -141,4 +141,4 @@ The table below describes the properties of the [IExperienceMedia](https://githu
 
 ## Experience Timeline
 
-The experience timeline is **built dynamically** chronologically, base on the `startDate` and `endDate` of each job experience.
+The experience timeline is **built dynamically** chronologically, based on the `startDate` and `endDate` of each job experience.
