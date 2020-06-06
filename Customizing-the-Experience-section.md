@@ -138,3 +138,7 @@ The table below describes the properties of the [IExperienceMedia](https://githu
     "http": "https://www.linkedin.com/company/swisscom/"
 }
 ```
+
+## Experience Timeline
+
+The experience timeline is **built dynamically** chronologically, base on the `startDate` and `endDate` of each job experience.
