@@ -35,7 +35,7 @@ The _Experience_ section is **built dynamically**, in case of keeping the origin
 
 The _Experience_ component uses the [experience-interfaces.ts](https://github.com/guilhermeborgesbastos/live-resume/blob/master/src/app/experience/experience-interfaces.ts) in order to standardize the inputs coming from the `src/assets/data/experiences.json`. Below, it's described each property of the [IExperience](https://github.com/guilhermeborgesbastos/live-resume/blob/4054533b71b350b1ab6d1953f7f51b147f93a832/src/app/experience/experience-interfaces.ts#L1) interface.
 
-| Property Name |    Type or Interface    | Description | Required |
+| Property Name | Type or Interface | Description | Required |
 |:---:|:---:|---|:---:|
 | position | number | Chronicle order experience position - _Unique value_ | ✔️ |
 | startAt | string | The experience's start date - _MM-DD-YYYY_ | ✔️ |
