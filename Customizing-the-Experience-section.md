@@ -57,6 +57,18 @@ The table below describes the properties of the [IExperienceInternationalization
 | [role](https://github.com/guilhermeborgesbastos/live-resume/blob/4054533b71b350b1ab6d1953f7f51b147f93a832/src/app/experience/experience-interfaces.ts#L17) | String | The internationalized role name per language |
 | [description](https://github.com/guilhermeborgesbastos/live-resume/blob/4054533b71b350b1ab6d1953f7f51b147f93a832/src/app/experience/experience-interfaces.ts#L18) | String | The internationalized experience description per language |
 
+**JSON example**
+
+```json
+{
+    "language": "en",
+    "city": "Uberaba",
+    "country": "Brazil",
+    "role": "Webmaster intern",
+    "description": "The <b>Fácil Tecnologias LTDA</b> is a company focused in solutions for education, its main product is a set of solutions for studying for getting the <i>driver license</i>, among them, there are multimedia, online applications, mobile apps, books, and others.<br><br>At <i>Fácil Tecnologias LTDA</i>, I got in touch with senior developers, learning best practices, patterns, and how to debate ideas and offer various solutions for the very same problem. It was the start point, a unique opportunity to turn theoretical knowledge into concrete solutions that were being used by hundreds of people every day."
+}
+```
+
 #### _IExperienceMedia_ interface properties
 
 The table below describes the properties of the [IExperienceMedia](https://github.com/guilhermeborgesbastos/live-resume/blob/4054533b71b350b1ab6d1953f7f51b147f93a832/src/app/experience/experience-interfaces.ts#L21) interface:
