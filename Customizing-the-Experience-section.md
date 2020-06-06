@@ -41,9 +41,9 @@ The _Experience_ component uses the [experience-interfaces.ts](https://github.co
 | startAt | string | The experience's start date - _MM-DD-YYYY_ | ✔️ |
 | endAt | string | The experience's end date - _MM-DD-YYYY_ | ✔️ |
 | companyName | string | The company name | ✔️ |
+| internationalizations | [IExperienceInternationalization](https://github.com/guilhermeborgesbastos/live-resume/blob/4054533b71b350b1ab6d1953f7f51b147f93a832/src/app/experience/experience-interfaces.ts#L13)[ ] | [Read interface description](Customizing-the-Experience-section#iexperienceinternationalization-interface-properties)  | ✔️ |
 | website | string | The company's website URL | ❌ |
 | backgroundUrl | string | The city's background image URL | ❌ |
-| internationalizations | [IExperienceInternationalization](https://github.com/guilhermeborgesbastos/live-resume/blob/4054533b71b350b1ab6d1953f7f51b147f93a832/src/app/experience/experience-interfaces.ts#L13)[ ] | [Read interface description](Customizing-the-Experience-section#iexperienceinternationalization-interface-properties)  | ✔️ |
 | technologies| string[] | List of technologies used on the job experience  | ❌ |
 | medias| [IExperienceMedia](https://github.com/guilhermeborgesbastos/live-resume/blob/4054533b71b350b1ab6d1953f7f51b147f93a832/src/app/experience/experience-interfaces.ts#L21)[ ] | [Read interface description](Customizing-the-Experience-section#iexperienceMedia-interface-properties)  | ❌ |
 
