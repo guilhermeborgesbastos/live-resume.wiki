@@ -24,3 +24,10 @@ The **Experience component** files are based on the schema below:
 | experience.component.responsivity.scss | Contains the responsive styles |
 | experience.component.ts | Contains the component's logic |
 | experience-timeline | A folder containing the experience's timeline child component |
+
+### Understanding the component structure
+
+The _Experience_ section is **built dynamically**, in case of keeping the original structure, no _coding_ is required. For content customization, it is only required a few changes on the [experience.json](https://github.com/guilhermeborgesbastos/live-resume/blob/master/src/assets/data/experience.json) file. 
+
+**In order to avoid issues and re-work, make sure to understand the JSON file data structure in the next topics.**
+
