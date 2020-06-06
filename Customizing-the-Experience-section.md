@@ -141,4 +141,5 @@ The table below describes the properties of the [IExperienceMedia](https://githu
 
 ## Experience Timeline
 
+![Experience Preview Image](https://github.com/guilhermeborgesbastos/live-resume/blob/master/markdown/experience-timeline-preview.jpg?raw=true)
 The experience timeline is **built dynamically** chronologically, based on the `startDate` and `endDate` of each job experience.
