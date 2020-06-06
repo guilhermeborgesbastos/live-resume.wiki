@@ -1,5 +1,5 @@
 * [Home](home)
-* [Responsivity](responsivity)
+* [Mobile Friendliness analysis](responsivity)
 * [Getting Started](getting-started)
   * [Prerequisite](getting-started#prerequisite)
   * [Installing and executing](getting-started#how-to-install-and-execute-locally)
