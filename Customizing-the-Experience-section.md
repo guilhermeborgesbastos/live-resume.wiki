@@ -43,7 +43,7 @@ The _Experience_ component uses the [experience-interfaces.ts](https://github.co
 | companyName | string | The company name | ✔️ |
 | website | string | The company's website URL | ❌ |
 | backgroundUrl | string | The city's background image URL | ✔️ |
-| internationalizations | [IExpInterna...](https://github.com/guilhermeborgesbastos/live-resume/blob/4054533b71b350b1ab6d1953f7f51b147f93a832/src/app/experience/experience-interfaces.ts#L13)[ ] | [Read interface description](Customizing-the-Experience-section#iexperienceinternationalization-interface-properties)  | ✔️ |
+| internationalizations | [IExpInterna...](https://github.com/guilhermeborgesbastos/live-resume/blob/4054533b71b350b1ab6d1953f7f51b147f93a832/src/app/experience/experience-interfaces.ts#L13)[] | [Read interface description](Customizing-the-Experience-section#iexperienceinternationalization-interface-properties)  | ✔️ |
 
 #### _IExperienceInternationalization_ interface properties
 
