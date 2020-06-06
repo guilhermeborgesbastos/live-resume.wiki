@@ -16,6 +16,7 @@
     * [Dialog phrases](customizing-the-welcome-section#customizing-the-dialog-phrases)
   * [Customizing Experience](customizing-the-experience-section)
     * [Structure](customizing-the-experience-section#component-schema)
+    * [Timeline](customizing-the-experience-section#experience-timeline)
   * [Customizing About](customizing-the-about-section)
     * [Structure](customizing-the-about-section#component-schema)
     * [Profile picture](Customizing-the-About-section#updating-the-profile-picture)
