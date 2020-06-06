@@ -45,7 +45,7 @@ The _Experience_ component uses the [experience-interfaces.ts](https://github.co
 | website | string | The company's website URL | ❌ |
 | backgroundUrl | string | The city's background image URL | ❌ |
 | technologies| string[] | List of technologies used on the job experience  | ❌ |
-| medias| [IExperienceMedia](https://github.com/guilhermeborgesbastos/live-resume/blob/4054533b71b350b1ab6d1953f7f51b147f93a832/src/app/experience/experience-interfaces.ts#L21)[ ] | [Read interface description](Customizing-the-Experience-section#iexperienceMedia-interface-properties)  | ❌ |
+| medias| [IExperienceMedia](https://github.com/guilhermeborgesbastos/live-resume/blob/4054533b71b350b1ab6d1953f7f51b147f93a832/src/app/experience/experience-interfaces.ts#L21)[ ] | [Read interface description](Customizing-the-Experience-section#iexperiencemedia-interface-properties)  | ❌ |
 
 **JSON example**
 
