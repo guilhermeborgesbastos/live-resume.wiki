@@ -78,3 +78,13 @@ The table below describes the properties of the [IExperienceMedia](https://githu
 | [icon](https://github.com/guilhermeborgesbastos/live-resume/blob/4054533b71b350b1ab6d1953f7f51b147f93a832/src/app/experience/experience-interfaces.ts#L22) | String | The social media icon according to the [Font Awesome catalog](https://www.w3schools.com/icons/fontawesome_icons_brand.asp) |
 | [title](https://github.com/guilhermeborgesbastos/live-resume/blob/4054533b71b350b1ab6d1953f7f51b147f93a832/src/app/experience/experience-interfaces.ts#L23) | String | The value displayed in the `alt` attribute of the icon |
 | [http](https://github.com/guilhermeborgesbastos/live-resume/blob/4054533b71b350b1ab6d1953f7f51b147f93a832/src/app/experience/experience-interfaces.ts#L24) | String | The HTTP address used in the anchor that wraps the icon |
+
+**JSON example**
+
+```json
+{
+    "icon": "linkedin",
+    "title": "LinkedIn QAT Global",
+    "http": "https://www.linkedin.com/company/qat/"
+}
+```
