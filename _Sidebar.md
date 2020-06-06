@@ -6,6 +6,7 @@
 * [Applying Customizations](applying-customizations)
   * [Adobe XD template](applying-customizations#downloading-adobe-xd-template)
   * [Template sections](applying-customizations#template-topics)
+  * [Customizing SEO](customizing-seo)
   * [Customizing Header](customizing-the-header-section)
     * [Structure](customizing-the-header-section#component-schema)
     * [Logo](customizing-the-header-section#customizing-the-logo)
