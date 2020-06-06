@@ -62,10 +62,10 @@ The table below describes the properties of the [IExperienceInternationalization
 ```json
 {
     "language": "en",
-    "city": "Uberaba",
-    "country": "Brazil",
-    "role": "Webmaster intern",
-    "description": "The <b>Fácil Tecnologias LTDA</b> is a company focused in solutions for education, its main product is a set of solutions for studying for getting the <i>driver license</i>, among them, there are multimedia, online applications, mobile apps, books, and others.<br><br>At <i>Fácil Tecnologias LTDA</i>, I got in touch with senior developers, learning best practices, patterns, and how to debate ideas and offer various solutions for the very same problem. It was the start point, a unique opportunity to turn theoretical knowledge into concrete solutions that were being used by hundreds of people every day."
+    "city": "Rotterdam",
+    "country": "Netherlands",
+    "role": "DevOps Engeneer",
+    "description": "<b>Swisscom</b> is the <b>#1</b> telecommunications company and one of the leading IT companies in Switzerland. Its products and services range from B2C products, such as <i>Swisscom TV</i>, to B2B IT solutions in multiple industries, such as <i>Banking, Health, Energy, Entertainment, and Advertising</i>.<br><br>In the <i>Swisscom DevOps Center</i> innovation and experimenting are deeply rooted in the DNA of the company. The multicultural environment with 15 nationalities, and a <i>Tribe/Squad</i> culture, contribute to putting us, the employees, as part of an international virtual team, specialized in DevOps among various other top technologies."
 }
 ```
 
@@ -84,7 +84,7 @@ The table below describes the properties of the [IExperienceMedia](https://githu
 ```json
 {
     "icon": "linkedin",
-    "title": "LinkedIn QAT Global",
-    "http": "https://www.linkedin.com/company/qat/"
+    "title": "LinkedIn Swisscom",
+    "http": "https://www.linkedin.com/company/swisscom/"
 }
 ```
