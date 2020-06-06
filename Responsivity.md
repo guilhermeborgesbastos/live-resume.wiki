@@ -4,7 +4,7 @@ In case of issues, feel free to enter in our community on [![Gitter](https://bad
 
 ## _Live resume_ Mobile Friendliness application
 
-The application is fully responsive for all screens, below is the result of the analysis made by [Woorank Analysis](https://www.woorank.com/) regarding the responsivity score of the `Live Resume`:
+The application is fully responsive for all screens, below is the result of the analysis made by [Woorank Analysis](https://www.woorank.com/) regarding the responsivity score of the `Live Resume` application:
 
 ![live-resume-responsivity-preview](https://github.com/guilhermeborgesbastos/live-resume/blob/master/markdown/live-resume-responsivity-preview.jpg)
 
