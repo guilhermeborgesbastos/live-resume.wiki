@@ -1,4 +1,5 @@
 * [Home](home)
+* [Responsivity](responsivity)
 * [Getting Started](getting-started)
   * [Prerequisite](getting-started#prerequisite)
   * [Installing and executing](getting-started#how-to-install-and-execute-locally)
