@@ -40,3 +40,5 @@ You as a **Web Developer** should say no for the conventional ~~text curriculum~
 * Ready for CDN usage.
 
 [Getting started page >](https://github.com/guilhermeborgesbastos/live-resume/wiki/getting-started)
+
+[![Analytics](https://ga-beacon.appspot.com/UA-165889560-1/wiki-home-page)](https://github.com/guilhermeborgesbastos/live-resume)
