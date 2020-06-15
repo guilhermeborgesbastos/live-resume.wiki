@@ -4,6 +4,8 @@ This Wiki page will lead you through the installation until the project executio
 
 ## Prerequisite
 
+> A video tutorial is also available [watch it](https://youtu.be/SmSCux_qx_Q).
+
 1. It is required to have Node.js with version _12.18.0_ or higher. To see what version of Node.js is installed on your machine type the following command in the terminal:
 ```
 node -v
@@ -19,6 +21,8 @@ npm -v
 4. If you haven't installed NPM in your machine then go to [this link](https://www.npmjs.com/get-npm) in order to install NPM.
 
 ## How to install and Execute locally
+
+> A video tutorial is also available [watch it](https://youtu.be/SmSCux_qx_Q).
 
 1. Fork this repository, by clicking the `Fork` button at the top-right on this page.
 [![Learn how to fork GitHub projects](https://github.com/guilhermeborgesbastos/live-resume/raw/master/markdown/fork.png)](https://guides.github.com/activities/forking/)
