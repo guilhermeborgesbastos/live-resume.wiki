@@ -24,19 +24,19 @@
 
 You as a **Web Developer** should say no for the conventional ~~text curriculum~~! **Why not make your own 'Live Resume' instead of an ordinary CV?!** All the code is fully available on this repository.
 
-## What's included?
+## What is included❓
 
-* A fully functional _Angular 9_ **Resume Application** with a customizable template and content;
-* Totally responsive for the mobile and desktop devices;
+* A fully functional _Angular 15_ application with a customizable template and content;
+* Totally responsive for the mobile and desktop devices _(allow mobile gestures too... ;))_;
 * Internationalization for English and Portuguese _(easy for adding/removing new languages - in18 lib)_;
 * Mobile navigation sharing _(Share the resume with native apps like Whatsapp, LinkedIn, Facebook, etc...)_;
+* A complete [Wiki](https://github.com/guilhermeborgesbastos/live-resume/wiki) that provides support;
 * Integrated with Google Analytics;
 * Optimized for SEO  _( Crawler and Bots from Google, Bing, etc... )_;
 * Using the schemas for structured data (schema.org);
 * Firebase integration in the contact form;
 * Composed of 5 custom sections ([Welcome](https://guilhermeborgesbastos.com/), [About Me](https://guilhermeborgesbastos.com/about), [Experiences](https://guilhermeborgesbastos.com/experience), [Posts](https://guilhermeborgesbastos.com/posts), and [Contact](https://guilhermeborgesbastos.com/contact));
 * Router fragment friendly (e.g: https://guilhermeborgesbastos.com/posts );
-* Source code verified by static code analyzers (safe and ready for production);
-* Ready for CDN usage.
+* Source code verified by static code analyzers _(safe and ready for production)_;
 
 [Getting started page >](https://github.com/guilhermeborgesbastos/live-resume/wiki/getting-started)
